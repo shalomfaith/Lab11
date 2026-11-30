@@ -1,0 +1,71 @@
+=== 2. Create and connect to a SQLite Database ===
+Connected to students.db
+<class 'sqlite3.Connection'> <class 'sqlite3.Cursor'>
+
+=== 3. Create a Table ===
+Table 'students' created successfully.
+Tables in database: [('students',), ('sqlite_sequence',)]
+
+=== 4. Insert Sample Data ===
+Sample data inserted into 'students' table.
+(1, 'Anna Reyes', 'BS ECE', 3)
+(2, 'Carlos Dela Cruz', 'BS EE', 2)
+(3, 'Mika Santos', 'BS CE', 1)
+
+=== 5. Query the Data ===
+All Students:
+(1, 'Anna Reyes', 'BS ECE', 3)
+(2, 'Carlos Dela Cruz', 'BS EE', 2)
+(3, 'Mika Santos', 'BS CE', 1)
+
+BS ECE Students:
+[(1, 'Anna Reyes', 'BS ECE', 3)]
+
+Sorted by Year Level:
+[(1, 'Anna Reyes', 'BS ECE', 3), (2, 'Carlos Dela Cruz', 'BS EE', 2), (3, 'Mika Santos', 'BS CE', 1)]
+
+Top 2 Students:
+[(1, 'Anna Reyes', 'BS ECE', 3), (2, 'Carlos Dela Cruz', 'BS EE', 2)]
+Filtered list of BS COE students:
+[(3, 'Mika Santos', 'BS CE', 1)]
+
+=== 6. Update and Delete Records ===
+Updated Anna Reyes to 4th year.
+Deleted Carlos Dela Cruz from the database.
+Mika Santos has been updated to 2nd year.
+
+=== 7. Use Aggregate Functions ===
+Total Students: 2
+Average Year Level: 3.0
+Students per Course: [('BS CE', 1), ('BS ECE', 1)]
+Total number of students per course:
+[('BS CE', 1), ('BS ECE', 1)]
+
+=== 8. Close the Database Connection ===
+Database connection closed.
+
+=== 9. Insert Data via User Input ===
+Enter full name: Enter course (e.g., BS ECE): Enter year level (e.g., 1, 2, 3): Student record successfully added.
+[(1, 'Anna Reyes', 'BS ECE', 4), (3, 'Mika Santos', 'BS CE', 2), (4, 'Juan Dela Cruz', 'BS ECE', 3)]
+
+=== 10. Reset Table Records for Testing ===
+All records deleted. ID counter reset.
+
+=== 11. Export Query Results to CSV File ===
+Data exported to 'students_export.csv'.
+
+=== 12. Create and Join Tables ===
+('Anna Reyes', 'BS ECE', 'Electronics and Communications Engineering')
+('Carlos Dela Cruz', 'BS EE', 'Electrical Engineering')
+('Mika Santos', 'BS CE', 'Civil Engineering')
+
+=== 13. Join with Filtering and Sorting ===
+('Mika Santos', 'BS CE', 'Civil Engineering')
+BS ECE students:
+('Anna Reyes', 'BS ECE', 'Electronics and Communications Engineering')
+
+=== 14. Search Using Pattern Matching ===
+Static search result:
+(1, 'Anna Reyes', 'BS ECE', 3)
+Enter a name keyword to search: Search results:
+(1, 'Anna Reyes', 'BS ECE', 3)
